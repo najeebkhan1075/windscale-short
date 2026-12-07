@@ -1,0 +1,112 @@
+{
+ "full_duration": 69.3205,
+ "sentence_sum_raw": 72.340834,
+ "scale": 0.9582485598659257,
+ "sentences": [
+  {
+   "sentence": "In nineteen fifty-seven, a British reactor caught fire, and a mocked chimney filter trapped much of the fallout.",
+   "start": 0.0,
+   "end": 5.609,
+   "duration": 5.609,
+   "words": 18
+  },
+  {
+   "sentence": "At Windscale, in Cumbria, two graphite piles made plutonium, cooled simply by blowing air through them and up tall chimneys.",
+   "start": 5.609,
+   "end": 11.815,
+   "duration": 6.206,
+   "words": 20
+  },
+  {
+   "sentence": "Inside Pile Number One, uranium fuel sat in thousands of channels through a great block of graphite.",
+   "start": 11.815,
+   "end": 16.857,
+   "duration": 5.042,
+   "words": 17
+  },
+  {
+   "sentence": "But radiation slowly stored hidden energy in that graphite, like a spring being wound tighter and tighter.",
+   "start": 16.857,
+   "end": 22.409,
+   "duration": 5.553,
+   "words": 17
+  },
+  {
+   "sentence": "So operators periodically heated the pile, an anneal, to let the stored energy escape gently.",
+   "start": 22.409,
+   "end": 27.508,
+   "duration": 5.098,
+   "words": 15
+  },
+  {
+   "sentence": "In October, a second heating came too soon.",
+   "start": 27.508,
+   "end": 29.909,
+   "duration": 2.401,
+   "words": 8
+  },
+  {
+   "sentence": "Temperatures kept rising, uranium cartridges split, and the fuel itself began to burn.",
+   "start": 29.909,
+   "end": 34.212,
+   "duration": 4.303,
+   "words": 13
+  },
+  {
+   "sentence": "For three days, fire glowed inside the pile while radioactive particles rode the cooling air toward the chimney.",
+   "start": 34.212,
+   "end": 39.538,
+   "duration": 5.326,
+   "words": 18
+  },
+  {
+   "sentence": "Luckily, filters insisted on by John Cockcroft, and nicknamed Cockcroft's Folly, trapped much of that dust.",
+   "start": 39.538,
+   "end": 44.664,
+   "duration": 5.127,
+   "words": 16
+  },
+  {
+   "sentence": "Unluckily, iodine still escaped, settled on pasture, and milk from nearby farms was banned and discarded for about a month.",
+   "start": 44.664,
+   "end": 50.302,
+   "duration": 5.638,
+   "words": 20
+  },
+  {
+   "sentence": "Think of a tea strainer held over a steaming pot.",
+   "start": 50.302,
+   "end": 53.3,
+   "duration": 2.997,
+   "words": 10
+  },
+  {
+   "sentence": "It cannot stop the steam, but it catches the leaves before they reach your cup.",
+   "start": 53.3,
+   "end": 57.149,
+   "duration": 3.849,
+   "words": 15
+  },
+  {
+   "sentence": "Nobody died in the fire itself, but the pile was sealed, its twin shut down, and reactor safety changed forever.",
+   "start": 57.149,
+   "end": 62.985,
+   "duration": 5.837,
+   "words": 20
+  },
+  {
+   "sentence": "The mocked filters had done their job.",
+   "start": 62.985,
+   "end": 65.017,
+   "duration": 2.032,
+   "words": 7
+  },
+  {
+   "sentence": "Windscale's lesson was simple: never laugh at the strainer until you have seen the fire.",
+   "start": 65.017,
+   "end": 69.321,
+   "duration": 4.303,
+   "words": 15
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "duration_s": 69.321,
+ "flash": [
+  168,
+  172
+ ],
+ "fps": 30,
+ "note": "1 hook fire glow/filter golden, 2 two piles coast, 3 graphite+Wigner spring, 4 anneal gauge, 5 fuel burns, 6 particles to filter, 7 Cockcroft filter, 8 milk churns pasture, 9 tea strainer, 10 sealed pile wreath golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 168
+  },
+  {
+   "id": 2,
+   "a": 168,
+   "b": 354
+  },
+  {
+   "id": 3,
+   "a": 354,
+   "b": 672
+  },
+  {
+   "id": 4,
+   "a": 672,
+   "b": 897
+  },
+  {
+   "id": 5,
+   "a": 897,
+   "b": 1026
+  },
+  {
+   "id": 6,
+   "a": 1026,
+   "b": 1186
+  },
+  {
+   "id": 7,
+   "a": 1186,
+   "b": 1340
+  },
+  {
+   "id": 8,
+   "a": 1340,
+   "b": 1509
+  },
+  {
+   "id": 9,
+   "a": 1509,
+   "b": 1714
+  },
+  {
+   "id": 10,
+   "a": 1714,
+   "b": 2080
+  }
+ ]
+}

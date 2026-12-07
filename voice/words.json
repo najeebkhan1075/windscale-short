@@ -1,0 +1,1147 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.131
+ },
+ {
+  "word": "nineteen",
+  "start": 0.171,
+  "end": 0.563
+ },
+ {
+  "word": "fifty-seven,",
+  "start": 0.603,
+  "end": 1.171
+ },
+ {
+  "word": "a",
+  "start": 1.211,
+  "end": 1.298
+ },
+ {
+  "word": "British",
+  "start": 1.338,
+  "end": 1.687
+ },
+ {
+  "word": "reactor",
+  "start": 1.727,
+  "end": 2.076
+ },
+ {
+  "word": "caught",
+  "start": 2.116,
+  "end": 2.421
+ },
+ {
+  "word": "fire,",
+  "start": 2.461,
+  "end": 2.723
+ },
+ {
+  "word": "and",
+  "start": 2.763,
+  "end": 2.937
+ },
+ {
+  "word": "a",
+  "start": 2.977,
+  "end": 3.065
+ },
+ {
+  "word": "mocked",
+  "start": 3.105,
+  "end": 3.41
+ },
+ {
+  "word": "chimney",
+  "start": 3.45,
+  "end": 3.799
+ },
+ {
+  "word": "filter",
+  "start": 3.839,
+  "end": 4.144
+ },
+ {
+  "word": "trapped",
+  "start": 4.184,
+  "end": 4.533
+ },
+ {
+  "word": "much",
+  "start": 4.573,
+  "end": 4.791
+ },
+ {
+  "word": "of",
+  "start": 4.831,
+  "end": 4.962
+ },
+ {
+  "word": "the",
+  "start": 5.002,
+  "end": 5.177
+ },
+ {
+  "word": "fallout.",
+  "start": 5.217,
+  "end": 5.609
+ },
+ {
+  "word": "At",
+  "start": 5.609,
+  "end": 5.74
+ },
+ {
+  "word": "Windscale,",
+  "start": 5.78,
+  "end": 6.259
+ },
+ {
+  "word": "in",
+  "start": 6.299,
+  "end": 6.43
+ },
+ {
+  "word": "Cumbria,",
+  "start": 6.47,
+  "end": 6.862
+ },
+ {
+  "word": "two",
+  "start": 6.902,
+  "end": 7.076
+ },
+ {
+  "word": "graphite",
+  "start": 7.116,
+  "end": 7.508
+ },
+ {
+  "word": "piles",
+  "start": 7.548,
+  "end": 7.81
+ },
+ {
+  "word": "made",
+  "start": 7.85,
+  "end": 8.068
+ },
+ {
+  "word": "plutonium,",
+  "start": 8.108,
+  "end": 8.587
+ },
+ {
+  "word": "cooled",
+  "start": 8.627,
+  "end": 8.932
+ },
+ {
+  "word": "simply",
+  "start": 8.972,
+  "end": 9.277
+ },
+ {
+  "word": "by",
+  "start": 9.317,
+  "end": 9.448
+ },
+ {
+  "word": "blowing",
+  "start": 9.488,
+  "end": 9.836
+ },
+ {
+  "word": "air",
+  "start": 9.876,
+  "end": 10.05
+ },
+ {
+  "word": "through",
+  "start": 10.09,
+  "end": 10.439
+ },
+ {
+  "word": "them",
+  "start": 10.479,
+  "end": 10.697
+ },
+ {
+  "word": "and",
+  "start": 10.737,
+  "end": 10.911
+ },
+ {
+  "word": "up",
+  "start": 10.951,
+  "end": 11.082
+ },
+ {
+  "word": "tall",
+  "start": 11.122,
+  "end": 11.339
+ },
+ {
+  "word": "chimneys.",
+  "start": 11.379,
+  "end": 11.815
+ },
+ {
+  "word": "Inside",
+  "start": 11.815,
+  "end": 12.12
+ },
+ {
+  "word": "Pile",
+  "start": 12.16,
+  "end": 12.378
+ },
+ {
+  "word": "Number",
+  "start": 12.418,
+  "end": 12.723
+ },
+ {
+  "word": "One,",
+  "start": 12.763,
+  "end": 12.981
+ },
+ {
+  "word": "uranium",
+  "start": 13.021,
+  "end": 13.37
+ },
+ {
+  "word": "fuel",
+  "start": 13.41,
+  "end": 13.628
+ },
+ {
+  "word": "sat",
+  "start": 13.668,
+  "end": 13.842
+ },
+ {
+  "word": "in",
+  "start": 13.882,
+  "end": 14.013
+ },
+ {
+  "word": "thousands",
+  "start": 14.053,
+  "end": 14.488
+ },
+ {
+  "word": "of",
+  "start": 14.528,
+  "end": 14.659
+ },
+ {
+  "word": "channels",
+  "start": 14.699,
+  "end": 15.091
+ },
+ {
+  "word": "through",
+  "start": 15.131,
+  "end": 15.48
+ },
+ {
+  "word": "a",
+  "start": 15.52,
+  "end": 15.607
+ },
+ {
+  "word": "great",
+  "start": 15.647,
+  "end": 15.909
+ },
+ {
+  "word": "block",
+  "start": 15.949,
+  "end": 16.21
+ },
+ {
+  "word": "of",
+  "start": 16.25,
+  "end": 16.381
+ },
+ {
+  "word": "graphite.",
+  "start": 16.421,
+  "end": 16.857
+ },
+ {
+  "word": "But",
+  "start": 16.857,
+  "end": 17.04
+ },
+ {
+  "word": "radiation",
+  "start": 17.08,
+  "end": 17.539
+ },
+ {
+  "word": "slowly",
+  "start": 17.579,
+  "end": 17.901
+ },
+ {
+  "word": "stored",
+  "start": 17.941,
+  "end": 18.262
+ },
+ {
+  "word": "hidden",
+  "start": 18.302,
+  "end": 18.624
+ },
+ {
+  "word": "energy",
+  "start": 18.664,
+  "end": 18.985
+ },
+ {
+  "word": "in",
+  "start": 19.025,
+  "end": 19.163
+ },
+ {
+  "word": "that",
+  "start": 19.203,
+  "end": 19.432
+ },
+ {
+  "word": "graphite,",
+  "start": 19.472,
+  "end": 19.931
+ },
+ {
+  "word": "like",
+  "start": 19.971,
+  "end": 20.201
+ },
+ {
+  "word": "a",
+  "start": 20.241,
+  "end": 20.333
+ },
+ {
+  "word": "spring",
+  "start": 20.373,
+  "end": 20.694
+ },
+ {
+  "word": "being",
+  "start": 20.734,
+  "end": 21.01
+ },
+ {
+  "word": "wound",
+  "start": 21.05,
+  "end": 21.325
+ },
+ {
+  "word": "tighter",
+  "start": 21.365,
+  "end": 21.732
+ },
+ {
+  "word": "and",
+  "start": 21.772,
+  "end": 21.956
+ },
+ {
+  "word": "tighter.",
+  "start": 21.996,
+  "end": 22.409
+ },
+ {
+  "word": "So",
+  "start": 22.409,
+  "end": 22.554
+ },
+ {
+  "word": "operators",
+  "start": 22.594,
+  "end": 23.077
+ },
+ {
+  "word": "periodically",
+  "start": 23.117,
+  "end": 23.745
+ },
+ {
+  "word": "heated",
+  "start": 23.785,
+  "end": 24.123
+ },
+ {
+  "word": "the",
+  "start": 24.163,
+  "end": 24.356
+ },
+ {
+  "word": "pile,",
+  "start": 24.396,
+  "end": 24.685
+ },
+ {
+  "word": "an",
+  "start": 24.725,
+  "end": 24.87
+ },
+ {
+  "word": "anneal,",
+  "start": 24.91,
+  "end": 25.296
+ },
+ {
+  "word": "to",
+  "start": 25.336,
+  "end": 25.481
+ },
+ {
+  "word": "let",
+  "start": 25.521,
+  "end": 25.714
+ },
+ {
+  "word": "the",
+  "start": 25.754,
+  "end": 25.948
+ },
+ {
+  "word": "stored",
+  "start": 25.988,
+  "end": 26.326
+ },
+ {
+  "word": "energy",
+  "start": 26.366,
+  "end": 26.703
+ },
+ {
+  "word": "escape",
+  "start": 26.743,
+  "end": 27.081
+ },
+ {
+  "word": "gently.",
+  "start": 27.121,
+  "end": 27.508
+ },
+ {
+  "word": "In",
+  "start": 27.508,
+  "end": 27.652
+ },
+ {
+  "word": "October,",
+  "start": 27.692,
+  "end": 28.126
+ },
+ {
+  "word": "a",
+  "start": 28.166,
+  "end": 28.263
+ },
+ {
+  "word": "second",
+  "start": 28.303,
+  "end": 28.64
+ },
+ {
+  "word": "heating",
+  "start": 28.68,
+  "end": 29.066
+ },
+ {
+  "word": "came",
+  "start": 29.106,
+  "end": 29.347
+ },
+ {
+  "word": "too",
+  "start": 29.387,
+  "end": 29.579
+ },
+ {
+  "word": "soon.",
+  "start": 29.619,
+  "end": 29.909
+ },
+ {
+  "word": "Temperatures",
+  "start": 29.909,
+  "end": 30.48
+ },
+ {
+  "word": "kept",
+  "start": 30.52,
+  "end": 30.74
+ },
+ {
+  "word": "rising,",
+  "start": 30.78,
+  "end": 31.131
+ },
+ {
+  "word": "uranium",
+  "start": 31.171,
+  "end": 31.523
+ },
+ {
+  "word": "cartridges",
+  "start": 31.563,
+  "end": 32.046
+ },
+ {
+  "word": "split,",
+  "start": 32.086,
+  "end": 32.394
+ },
+ {
+  "word": "and",
+  "start": 32.434,
+  "end": 32.61
+ },
+ {
+  "word": "the",
+  "start": 32.65,
+  "end": 32.826
+ },
+ {
+  "word": "fuel",
+  "start": 32.866,
+  "end": 33.085
+ },
+ {
+  "word": "itself",
+  "start": 33.125,
+  "end": 33.433
+ },
+ {
+  "word": "began",
+  "start": 33.473,
+  "end": 33.737
+ },
+ {
+  "word": "to",
+  "start": 33.777,
+  "end": 33.908
+ },
+ {
+  "word": "burn.",
+  "start": 33.948,
+  "end": 34.212
+ },
+ {
+  "word": "For",
+  "start": 34.212,
+  "end": 34.377
+ },
+ {
+  "word": "three",
+  "start": 34.417,
+  "end": 34.663
+ },
+ {
+  "word": "days,",
+  "start": 34.703,
+  "end": 34.95
+ },
+ {
+  "word": "fire",
+  "start": 34.99,
+  "end": 35.195
+ },
+ {
+  "word": "glowed",
+  "start": 35.235,
+  "end": 35.523
+ },
+ {
+  "word": "inside",
+  "start": 35.563,
+  "end": 35.851
+ },
+ {
+  "word": "the",
+  "start": 35.891,
+  "end": 36.055
+ },
+ {
+  "word": "pile",
+  "start": 36.095,
+  "end": 36.301
+ },
+ {
+  "word": "while",
+  "start": 36.341,
+  "end": 36.588
+ },
+ {
+  "word": "radioactive",
+  "start": 36.628,
+  "end": 37.121
+ },
+ {
+  "word": "particles",
+  "start": 37.161,
+  "end": 37.572
+ },
+ {
+  "word": "rode",
+  "start": 37.612,
+  "end": 37.818
+ },
+ {
+  "word": "the",
+  "start": 37.858,
+  "end": 38.022
+ },
+ {
+  "word": "cooling",
+  "start": 38.062,
+  "end": 38.391
+ },
+ {
+  "word": "air",
+  "start": 38.431,
+  "end": 38.595
+ },
+ {
+  "word": "toward",
+  "start": 38.635,
+  "end": 38.923
+ },
+ {
+  "word": "the",
+  "start": 38.963,
+  "end": 39.128
+ },
+ {
+  "word": "chimney.",
+  "start": 39.168,
+  "end": 39.538
+ },
+ {
+  "word": "Luckily,",
+  "start": 39.538,
+  "end": 39.915
+ },
+ {
+  "word": "filters",
+  "start": 39.955,
+  "end": 40.29
+ },
+ {
+  "word": "insisted",
+  "start": 40.33,
+  "end": 40.707
+ },
+ {
+  "word": "on",
+  "start": 40.747,
+  "end": 40.873
+ },
+ {
+  "word": "by",
+  "start": 40.913,
+  "end": 41.039
+ },
+ {
+  "word": "John",
+  "start": 41.079,
+  "end": 41.288
+ },
+ {
+  "word": "Cockcroft,",
+  "start": 41.328,
+  "end": 41.79
+ },
+ {
+  "word": "and",
+  "start": 41.83,
+  "end": 41.997
+ },
+ {
+  "word": "nicknamed",
+  "start": 42.037,
+  "end": 42.456
+ },
+ {
+  "word": "Cockcroft's",
+  "start": 42.496,
+  "end": 42.999
+ },
+ {
+  "word": "Folly,",
+  "start": 43.039,
+  "end": 43.333
+ },
+ {
+  "word": "trapped",
+  "start": 43.373,
+  "end": 43.708
+ },
+ {
+  "word": "much",
+  "start": 43.748,
+  "end": 43.958
+ },
+ {
+  "word": "of",
+  "start": 43.998,
+  "end": 44.123
+ },
+ {
+  "word": "that",
+  "start": 44.163,
+  "end": 44.373
+ },
+ {
+  "word": "dust.",
+  "start": 44.413,
+  "end": 44.664
+ },
+ {
+  "word": "Unluckily,",
+  "start": 44.664,
+  "end": 45.097
+ },
+ {
+  "word": "iodine",
+  "start": 45.137,
+  "end": 45.412
+ },
+ {
+  "word": "still",
+  "start": 45.452,
+  "end": 45.688
+ },
+ {
+  "word": "escaped,",
+  "start": 45.728,
+  "end": 46.082
+ },
+ {
+  "word": "settled",
+  "start": 46.122,
+  "end": 46.437
+ },
+ {
+  "word": "on",
+  "start": 46.477,
+  "end": 46.595
+ },
+ {
+  "word": "pasture,",
+  "start": 46.635,
+  "end": 46.989
+ },
+ {
+  "word": "and",
+  "start": 47.029,
+  "end": 47.187
+ },
+ {
+  "word": "milk",
+  "start": 47.227,
+  "end": 47.423
+ },
+ {
+  "word": "from",
+  "start": 47.463,
+  "end": 47.66
+ },
+ {
+  "word": "nearby",
+  "start": 47.7,
+  "end": 47.975
+ },
+ {
+  "word": "farms",
+  "start": 48.015,
+  "end": 48.251
+ },
+ {
+  "word": "was",
+  "start": 48.291,
+  "end": 48.449
+ },
+ {
+  "word": "banned",
+  "start": 48.489,
+  "end": 48.764
+ },
+ {
+  "word": "and",
+  "start": 48.804,
+  "end": 48.961
+ },
+ {
+  "word": "discarded",
+  "start": 49.001,
+  "end": 49.395
+ },
+ {
+  "word": "for",
+  "start": 49.435,
+  "end": 49.592
+ },
+ {
+  "word": "about",
+  "start": 49.632,
+  "end": 49.868
+ },
+ {
+  "word": "a",
+  "start": 49.908,
+  "end": 49.987
+ },
+ {
+  "word": "month.",
+  "start": 50.027,
+  "end": 50.302
+ },
+ {
+  "word": "Think",
+  "start": 50.302,
+  "end": 50.619
+ },
+ {
+  "word": "of",
+  "start": 50.659,
+  "end": 50.817
+ },
+ {
+  "word": "a",
+  "start": 50.857,
+  "end": 50.962
+ },
+ {
+  "word": "tea",
+  "start": 51.002,
+  "end": 51.213
+ },
+ {
+  "word": "strainer",
+  "start": 51.253,
+  "end": 51.728
+ },
+ {
+  "word": "held",
+  "start": 51.768,
+  "end": 52.032
+ },
+ {
+  "word": "over",
+  "start": 52.072,
+  "end": 52.336
+ },
+ {
+  "word": "a",
+  "start": 52.376,
+  "end": 52.481
+ },
+ {
+  "word": "steaming",
+  "start": 52.521,
+  "end": 52.996
+ },
+ {
+  "word": "pot.",
+  "start": 53.036,
+  "end": 53.3
+ },
+ {
+  "word": "It",
+  "start": 53.3,
+  "end": 53.423
+ },
+ {
+  "word": "cannot",
+  "start": 53.463,
+  "end": 53.751
+ },
+ {
+  "word": "stop",
+  "start": 53.791,
+  "end": 53.996
+ },
+ {
+  "word": "the",
+  "start": 54.036,
+  "end": 54.201
+ },
+ {
+  "word": "steam,",
+  "start": 54.241,
+  "end": 54.528
+ },
+ {
+  "word": "but",
+  "start": 54.568,
+  "end": 54.733
+ },
+ {
+  "word": "it",
+  "start": 54.773,
+  "end": 54.896
+ },
+ {
+  "word": "catches",
+  "start": 54.936,
+  "end": 55.265
+ },
+ {
+  "word": "the",
+  "start": 55.305,
+  "end": 55.47
+ },
+ {
+  "word": "leaves",
+  "start": 55.51,
+  "end": 55.797
+ },
+ {
+  "word": "before",
+  "start": 55.837,
+  "end": 56.125
+ },
+ {
+  "word": "they",
+  "start": 56.165,
+  "end": 56.371
+ },
+ {
+  "word": "reach",
+  "start": 56.411,
+  "end": 56.657
+ },
+ {
+  "word": "your",
+  "start": 56.697,
+  "end": 56.903
+ },
+ {
+  "word": "cup.",
+  "start": 56.943,
+  "end": 57.149
+ },
+ {
+  "word": "Nobody",
+  "start": 57.149,
+  "end": 57.463
+ },
+ {
+  "word": "died",
+  "start": 57.503,
+  "end": 57.728
+ },
+ {
+  "word": "in",
+  "start": 57.768,
+  "end": 57.902
+ },
+ {
+  "word": "the",
+  "start": 57.942,
+  "end": 58.122
+ },
+ {
+  "word": "fire",
+  "start": 58.162,
+  "end": 58.387
+ },
+ {
+  "word": "itself,",
+  "start": 58.427,
+  "end": 58.786
+ },
+ {
+  "word": "but",
+  "start": 58.826,
+  "end": 59.006
+ },
+ {
+  "word": "the",
+  "start": 59.046,
+  "end": 59.226
+ },
+ {
+  "word": "pile",
+  "start": 59.266,
+  "end": 59.49
+ },
+ {
+  "word": "was",
+  "start": 59.53,
+  "end": 59.71
+ },
+ {
+  "word": "sealed,",
+  "start": 59.75,
+  "end": 60.109
+ },
+ {
+  "word": "its",
+  "start": 60.149,
+  "end": 60.329
+ },
+ {
+  "word": "twin",
+  "start": 60.369,
+  "end": 60.594
+ },
+ {
+  "word": "shut",
+  "start": 60.634,
+  "end": 60.858
+ },
+ {
+  "word": "down,",
+  "start": 60.898,
+  "end": 61.168
+ },
+ {
+  "word": "and",
+  "start": 61.208,
+  "end": 61.388
+ },
+ {
+  "word": "reactor",
+  "start": 61.428,
+  "end": 61.787
+ },
+ {
+  "word": "safety",
+  "start": 61.827,
+  "end": 62.141
+ },
+ {
+  "word": "changed",
+  "start": 62.181,
+  "end": 62.541
+ },
+ {
+  "word": "forever.",
+  "start": 62.581,
+  "end": 62.985
+ },
+ {
+  "word": "The",
+  "start": 62.985,
+  "end": 63.169
+ },
+ {
+  "word": "mocked",
+  "start": 63.209,
+  "end": 63.531
+ },
+ {
+  "word": "filters",
+  "start": 63.571,
+  "end": 63.938
+ },
+ {
+  "word": "had",
+  "start": 63.978,
+  "end": 64.162
+ },
+ {
+  "word": "done",
+  "start": 64.202,
+  "end": 64.432
+ },
+ {
+  "word": "their",
+  "start": 64.472,
+  "end": 64.747
+ },
+ {
+  "word": "job.",
+  "start": 64.787,
+  "end": 65.017
+ },
+ {
+  "word": "Windscale's",
+  "start": 65.017,
+  "end": 65.522
+ },
+ {
+  "word": "lesson",
+  "start": 65.562,
+  "end": 65.856
+ },
+ {
+  "word": "was",
+  "start": 65.896,
+  "end": 66.065
+ },
+ {
+  "word": "simple:",
+  "start": 66.105,
+  "end": 66.441
+ },
+ {
+  "word": "never",
+  "start": 66.481,
+  "end": 66.733
+ },
+ {
+  "word": "laugh",
+  "start": 66.773,
+  "end": 67.026
+ },
+ {
+  "word": "at",
+  "start": 67.066,
+  "end": 67.192
+ },
+ {
+  "word": "the",
+  "start": 67.232,
+  "end": 67.4
+ },
+ {
+  "word": "strainer",
+  "start": 67.44,
+  "end": 67.819
+ },
+ {
+  "word": "until",
+  "start": 67.859,
+  "end": 68.111
+ },
+ {
+  "word": "you",
+  "start": 68.151,
+  "end": 68.319
+ },
+ {
+  "word": "have",
+  "start": 68.359,
+  "end": 68.57
+ },
+ {
+  "word": "seen",
+  "start": 68.61,
+  "end": 68.82
+ },
+ {
+  "word": "the",
+  "start": 68.86,
+  "end": 69.028
+ },
+ {
+  "word": "fire.",
+  "start": 69.068,
+  "end": 69.32
+ }
+]
