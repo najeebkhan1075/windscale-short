@@ -1,0 +1,96 @@
+name: Render Windscale Fire (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: 0, end: 103 }
+          - { name: "01", start: 104, end: 207 }
+          - { name: "02", start: 208, end: 311 }
+          - { name: "03", start: 312, end: 415 }
+          - { name: "04", start: 416, end: 519 }
+          - { name: "05", start: 520, end: 623 }
+          - { name: "06", start: 624, end: 727 }
+          - { name: "07", start: 728, end: 831 }
+          - { name: "08", start: 832, end: 935 }
+          - { name: "09", start: 936, end: 1039 }
+          - { name: "10", start: 1040, end: 1143 }
+          - { name: "11", start: 1144, end: 1247 }
+          - { name: "12", start: 1248, end: 1351 }
+          - { name: "13", start: 1352, end: 1455 }
+          - { name: "14", start: 1456, end: 1559 }
+          - { name: "15", start: 1560, end: 1663 }
+          - { name: "16", start: 1664, end: 1767 }
+          - { name: "17", start: 1768, end: 1871 }
+          - { name: "18", start: 1872, end: 1975 }
+          - { name: "19", start: 1976, end: 2079 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.start }}-${{ matrix.end }} (env mode, jpeg)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Verify frame count
+        working-directory: remotion
+        run: |
+          GOT=$(ls out/frames/*.jpeg | wc -l | tr -dc '0-9')
+          echo "frames=$GOT"
+          test "$GOT" = "$(( ${{ matrix.end }} - ${{ matrix.start }} + 1 ))"
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: frames
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Stitch image2, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          GOT=$(ls frames/*.jpeg | wc -l | tr -dc '0-9'); echo "total frames=$GOT"; test "$GOT" = "2080"
+          ffmpeg -y -v error -framerate 30 -i frames/%05d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k windscale-video.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate -of default=nw=1 windscale-video.mp4
+          python3 remotion/scripts/short_qa.py windscale-video.mp4 out/windscale/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: windscale-final
+          path: windscale-video.mp4
+          retention-days: 7
